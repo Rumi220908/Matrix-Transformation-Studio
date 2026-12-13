@@ -1,0 +1,6 @@
+{
+  "name": "Matrix Transformation Studio",
+  "description": "Interactive linear algebra and matrix transformation visualization laboratory for engineering mathematics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
